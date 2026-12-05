@@ -8,25 +8,25 @@ Si vous voulez **Installer** vos configurations, cliquez [ici](#Installer)
 
 <table>
   <tr>
-    <th>le bureau avec kitty</th>
+    <th>Terminal Alacritty</th>
     <!-- "desktop" -> le bureau?? l'interface generale?? -->
-    <th>neovim avec telescope</th>
+    <th>NeoVim</th>
   </tr>
   <tr>
     <td align="center">
        <img src="1.png" alt="desktop" width=400>
     </td>
     <td align="center">
-      <img src="2.png" alt="neovim with telescope" width=400>
+      <img src="2.png" alt="NeoVim" width=400>
     </td>
   </tr>
   <tr>
-    <th>neovim</th>
+    <th>btop</th>
     <th>fuzzel</th>
   </tr>
   <tr>
     <td align="center">
-      <img src="3.png" alt="neovim" width="400">
+      <img src="3.png" alt="btop avec alacritty a droite" width="400">
     </td>
     <td align="center">
       <img src="4.png" alt="neovim" width="400">

@@ -15,27 +15,27 @@ many configurations would have been impossible without these free ressources: [C
 
 <table>
   <tr>
-    <th>desktop with kitty</th>
-    <th>neovim with telescope</fth>
+    <th>Alacritty Terminal</th>
+    <th>NeoVim</fth>
   </tr>
   <tr>
     <td align="center">
        <img src="assets/1.png" alt="desktop" width=400>
     </td>
     <td align="center">
-      <img src="assets/2.png" alt="neovim with telescope" width=400>
+      <img src="assets/2.png" alt="NeoVim" width=400>
     </td>
   </tr>
   <tr>
-    <th>neovim</th>
+    <th>btop</th>
     <th>fuzzel</th>
   </tr>
   <tr>
     <td align="center">
-      <img src="assets/3.png" alt="neovim" width="400">
+      <img src="assets/3.png" alt="an image with btop and alacritty on the right" width="400">
     </td>
     <td align="center">
-      <img src="assets/4.png" alt="neovim" width="400">
+      <img src="assets/4.png" alt="" width="400">
     </td>
   </tr>
 </table>
