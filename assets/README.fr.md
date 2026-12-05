@@ -6,6 +6,8 @@ Les (dotfiles) sont des fichiers utilisés pour modifier votre système.  Vous p
 
 Si vous voulez **Installer** vos configurations, cliquez [ici](#Installer)
 
+Plusieurs configurations auraient étées impossibles sans ces ressources gratuites [Credits](#Credits)
+
 <table>
   <tr>
     <th>Terminal Alacritty</th>
@@ -130,60 +132,6 @@ par exemple: ``./setup -c hyprland`` installe la configuration hyprland *(unique
 Vous pouvez utiliser le drapeau ``-p`` afin d'installer un paquet avec le bon "Package Manager"
 
 par exemple: ``./setup -p cava`` Cette commande installe cava *(uniquement le paquet, utilisez ``-c`` pour la configuration)*
-
-## Touches utiles pour Hyprland
-des touches utiles a connaitre:
-(super = "la touche Windows")
- 
-  super + Q -> **execute kitty**
->  (le terminal par utilisé par défaut)
-
-  super + M -> **sortir de hyprland**
-
-  super + V -> **Basculer le mode Flottant**
->  (permet aux fenetres de s'empiler les unes par dessus les autres)
-
-  super + C -> **Fermer la fenêtre**
-
-
-### ouvrir les applications (dans Hyprland & SwayWm)
-
-  super + R -> **exécuter [fuzzel](https://codeberg.org/dnkl/fuzzel)**
->  (fuzzel exécute les applications présentes sur le système)
-
-
-  super + E -> **exécuter [dolphin](https://github.com/KDE/dolphin)**
->  *(un gestionnaire de fichiers avec interface graphique)*
-
-
-  super + 1 -> **exécuter [Floorp](https://github.com/Floorp-Projects/Floorp)**
->  *(un navigateur web basé sur firefox/gecko)*
- 
-  super + 2 -> **exécuter [Firefox](https://github.com/mozilla-firefox/firefox)**
- 
-  super + 3 -> **exécuter [Chromium](https://source.chromium.org/chromium)**
->  *(Chromium est google Chrome sans google (DeGoogled) )*
- 
-  super + 4 -> **exécuter [LibreWolf](https://codeberg.org/librewolf/source)**
->  *(un navigateur web basé sur firefox/gecko)*
- 
-  super + 0 -> **exécuter [OBS](https://github.com/obsproject/obs-studio)**
->  *(un programme open source permettant de diffuser et d'enregistrer des vidéos)*
-
-## Multi Tasking
-super + F1 -> **espace de travail 1**
-
-super + MAJ + F1 -> **déplacer la fenètre vers l'espace de travail 1** 
- 
- > *super + (F1-F11) -> espace de travail (1-11)*
-
-ALT + Q -> **focus kitty**
-
-ALT + 1 -> **focus floorp**
-
-ALT + 2 -> **focus firefox**
-
-ALT + 0 -> **focus obs**
 
 
 Si jamais vous rencontrez un problème, veuillez le signaler en fournissant les traces du programme (logs), cela m'aide à améliorer ce script.
