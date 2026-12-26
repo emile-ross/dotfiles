@@ -6,6 +6,10 @@
 
 # AWSMVERSION: 3.3
 
+fastfetch
+
+
+CC="clang"
 # Periodic auto-update on Zsh startup: 'ask' or 'no'.
 # You can manually run `z4h update` to update everything.
 zstyle ':z4h:' auto-update      'no'
@@ -30,6 +34,8 @@ zstyle ':z4h:fzf-complete' recurse-dirs 'no'
 
 # Enable direnv to automatically source .envrc files.
 zstyle ':z4h:direnv'         enable 'no'
+# Show "loading" and "unloading" notifications from direnv.
+zstyle ':z4h:direnv:success' notify 'yes'
 
 # Enable ('yes') or disable ('no') automatic teleportation of z4h over
 # SSH when connecting to these hosts.
@@ -60,9 +66,13 @@ path=(~/bin $path)
 
 # Export environment variables.
 export GPG_TTY=$TTY
+export NPM_CONFIG_GIT_FETCH_DISABLED=false
 
 # Source additional local files if they exist.
 z4h source ~/.env.zsh
+
+z4h source ohmyzsh/ohmyzsh/lib/diagnostics.zsh  # source an individual file
+z4h load   ohmyzsh/ohmyzsh/plugins/emoji-clock  # load a plugin
 
 # Define key bindings.
 z4h bindkey z4h-backward-kill-word  Ctrl+Backspace     Ctrl+H
@@ -71,10 +81,6 @@ z4h bindkey z4h-backward-kill-zword Ctrl+Alt+Backspace
 z4h bindkey undo Ctrl+/ Shift+Tab  # undo the last command line change
 z4h bindkey redo Alt+/             # redo the last undone command line change
 
-# z4h bindkey z4h-cd-back    Alt+Left   # cd into the previous directory
-# z4h bindkey z4h-cd-forward Alt+Right  # cd into the next directory
-# z4h bindkey z4h-cd-up      Alt+Up     # cd into the parent directory
-# z4h bindkey z4h-cd-down    Alt+Down   # cd into a child directory
 
 # Autoload functions.
 autoload -Uz zmv
@@ -87,15 +93,28 @@ compdef _directories md
 [[ -z $z4h_win_home ]] || hash -d w=$z4h_win_home
 
 # Define aliases.
-# alias tree='tree -a -I .git'
+alias tree='tree -a -I .git'
 
 # Add flags to existing aliases.
 alias ls="${aliases[ls]:-ls} -A"
-alias l='ls -a --color=auto'
-alias pls='sudo'
-# alias nas='cd /mnt/nas/'
-alias swayconf='nvim ~/.config/sway/config'
+alias l="eza -A --icons=auto --sort=size"
+alias shut="systemctl poweroff"
+alias lock="swaylock -c 000000"
+alias update="sudo bash ~/n/tools/system-update.sh"
+alias github="ln -sf ~/.gitconfig-github ~/.gitconfig"
+alias codeberg="ln -sf ~/.gitconfig-codeberg ~/.gitconfig"
+alias dnd="swaync-client -d"
+alias tz="date +%z"
+# alias vi="nvim"
+alias exx="swaymsg exit"
 
 # Set shell options: http://zsh.sourceforge.net/Doc/Release/Options.html.
 setopt glob_dots     # no special treatment for file names with a leading dot
 setopt no_auto_menu  # require an extra TAB press to open the completion menu
+export LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LANG=en_US.UTF-8
+export PATH="$HOME/.local/share/npm/bin:$PATH"
