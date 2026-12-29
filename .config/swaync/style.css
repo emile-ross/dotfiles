@@ -20,7 +20,7 @@
 
 * {
   font-family: 'Maple Mono NF';
-  font-size: 12px;
+  font-size: 14px;
 }
 
 .control-center {
@@ -45,7 +45,7 @@
 }
 
 .floating-notifications .notification {
-  border: 1px solid rgba(89, 89, 89, 0.67);
+  border: 1px solid rgba(95, 95, 95, 0.50);
 }
 
 .notification-content .image {

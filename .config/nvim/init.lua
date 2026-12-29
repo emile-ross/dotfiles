@@ -26,6 +26,8 @@ vim.opt.shiftwidth = 8
 
 vim.opt.scrolloff = 6
 
+vim.opt.mouse = ""
+
 -- setup must be called before loading
 
 -- Using lazy.nvim
