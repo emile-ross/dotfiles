@@ -82,7 +82,7 @@
     "interval": 10
   },
   "battery": {
-    "bat": "BAT0",
+    "bat": "BAT1",
     "adapter": "AC",
     "interval": 20,
     "states": {
