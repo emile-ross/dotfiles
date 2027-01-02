@@ -11,14 +11,20 @@ fn main() {
 enum ConfigType {
     Alacritty,
     Bpytop,
+    Bash,
     Btop,
     Cava,
     Fastfetch,
     Fuzzel,
     Rofi,
     Sway,
+    Nvim,
+    Hyprland,
+    Gtklock,
     SwayBg,
     SwayNc,
+    Kitty,
+    Mpv,
     Waybar,
     Wlogout
 }
@@ -26,19 +32,19 @@ enum ConfigType {
 
 fn match_package(name : &'static str) -> Option<ConfigType>{
     match name {
-        "bash" => todo!("not implemented"),
-        "bpyt" | "bpytop" => todo!("not implemented"),
-        "btop" => todo!("not implemented"),
-        "cava" => todo!("not implemented"),
-        "fast" | "fastfetch" => todo!("not implemented"),
-        "fuzz" | "fuzzel" => todo!("not implemented"),
-        "gtkl" | "gtklock" => todo!("not implemented"),
-        "hyprland" | "Hyprland" | "hypr" | "Hypr" => todo!("not implemented"),
-        "kitty" => todo!("not implemented"),
-        "mpv" => todo!("not implemented"),
-        "nvim" | "neovim" | "Neovim" | "NeoVim" | "Nvim" => todo!("not implemented"),
-        "sway" | "swaywm" => todo!(" => not implemented"),
-        "wayb" | "waybar" => todo!("not implemented"),
+        "bash" => Some(ConfigType::Bash),
+        "bpyt" | "bpytop" => Some(ConfigType::Bpytop),
+        "btop" => Some(ConfigType::Btop),
+        "cava" => Some(ConfigType::Cava),
+        "fast" | "fastfetch" => Some(ConfigType::Fastfetch),
+        "fuzz" | "fuzzel" => Some(ConfigType::Fuzzel),
+        "gtkl" | "gtklock" => Some(ConfigType::Gtklock),
+        "hyprland" | "Hyprland" | "hypr" | "Hypr" => Some(ConfigType::Hyprland),
+        "kitty" => Some(ConfigType::Kitty),
+        "mpv" => Some(ConfigType::Mpv),
+        "nvim" | "neovim" | "Neovim" | "NeoVim" | "Nvim" => Some(ConfigType::Nvim),
+        "sway" | "swaywm" => Some(ConfigType::Waybar),
+        "wayb" | "waybar" => Some(ConfigType::Waybar),
         "zsh" => todo!("not implemented"),
         &_ => None
     }
