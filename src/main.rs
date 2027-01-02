@@ -1,32 +1,32 @@
 use std::env;
 
+enum ConfigType {
+    Alacritty,
+    Bash,
+    Bpytop,
+    Btop,
+    Cava,
+    Fastfetch,
+    Fuzzel,
+    Gtklock,
+    Hyprland,
+    Kitty,
+    Mpv,
+    Nvim,
+    Rofi,
+    Sway,
+    SwayBg,
+    SwayNc,
+    Waybar,
+    Wlogout
+}
+
 fn main() {
     let args: Vec<String> = env::args().collect();
 
     let argument = args.get(1).
         expect("expected at least one program to backup");
     println!("{argument}");
-}
-
-enum ConfigType {
-    Alacritty,
-    Bpytop,
-    Bash,
-    Btop,
-    Cava,
-    Fastfetch,
-    Fuzzel,
-    Rofi,
-    Sway,
-    Nvim,
-    Hyprland,
-    Gtklock,
-    SwayBg,
-    SwayNc,
-    Kitty,
-    Mpv,
-    Waybar,
-    Wlogout
 }
 
 
