@@ -24,28 +24,22 @@ enum ConfigType {
 }
 
 
-fn match_package(name : &'static str) -> ConfigType{
+fn match_package(name : &'static str) -> Option<ConfigType>{
     match name {
         "bash" => todo!("not implemented"),
-        "bpyt" => todo!("not implemented"),
-        "bpytop" => todo!("not implemented"),
+        "bpyt" | "bpytop" => todo!("not implemented"),
         "btop" => todo!("not implemented"),
         "cava" => todo!("not implemented"),
-        "fast" => todo!("not implemented"),
-        "fastfetch" => todo!("not implemented"),
-        "fuzz" => todo!("not implemented"), 
-        "fuzzel" => todo!("not implemented"),
-        "gtkl" => todo!("not implemented"),
-        "gtklock" => todo!("not implemented"),
+        "fast" | "fastfetch" => todo!("not implemented"),
+        "fuzz" | "fuzzel" => todo!("not implemented"),
+        "gtkl" | "gtklock" => todo!("not implemented"),
         "hyprland" | "Hyprland" | "hypr" | "Hypr" => todo!("not implemented"),
         "kitty" => todo!("not implemented"),
         "mpv" => todo!("not implemented"),
         "nvim" | "neovim" | "Neovim" | "NeoVim" | "Nvim" => todo!("not implemented"),
-        "sway" => todo!("not implemented"),
-        "swaywm" => todo!(" => not implemented"),
-        "wayb" => todo!("not implemented"),
-        "waybar" => todo!("not implemented"),
+        "sway" | "swaywm" => todo!(" => not implemented"),
+        "wayb" | "waybar" => todo!("not implemented"),
         "zsh" => todo!("not implemented"),
-        &_ => println!("Unknown")
+        &_ => None
     }
 }
